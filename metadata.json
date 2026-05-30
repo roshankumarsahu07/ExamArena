@@ -1,0 +1,6 @@
+{
+  "name": "Online Examination System",
+  "description": "A feature-rich, beautiful, and secure real-time online examination system for managing subjects, questions, student testing, and result analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

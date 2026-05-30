@@ -1,0 +1,17 @@
+[
+  {
+    "id": "maths",
+    "name": "Mathematics",
+    "description": "Algebra, calculus, and basic arithmetic"
+  },
+  {
+    "id": "science",
+    "name": "Science",
+    "description": "Physics, chemistry, and biology fundamentals"
+  },
+  {
+    "id": "history",
+    "name": "History",
+    "description": "World History, global events, and historical civilizations"
+  }
+]

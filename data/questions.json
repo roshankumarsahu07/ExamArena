@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "subjectId": "maths",
+    "question": "What is the value of Pi (π) rounded to two decimal places?",
+    "options": ["3.12", "3.14", "3.16", "3.18"],
+    "answer": "3.14"
+  },
+  {
+    "id": 2,
+    "subjectId": "maths",
+    "question": "What is the square root of 144?",
+    "options": ["10", "11", "12", "14"],
+    "answer": "12"
+  },
+  {
+    "id": 3,
+    "subjectId": "maths",
+    "question": "If 3x + 5 = 20, what is the value of x?",
+    "options": ["3", "4", "5", "6"],
+    "answer": "5"
+  },
+  {
+    "id": 4,
+    "subjectId": "maths",
+    "question": "What is the sum of angles in a triangle?",
+    "options": ["90°", "180°", "270°", "360°"],
+    "answer": "180°"
+  },
+  {
+    "id": 5,
+    "subjectId": "maths",
+    "question": "Which of the following is a prime number?",
+    "options": ["9", "15", "21", "23"],
+    "answer": "23"
+  },
+  {
+    "id": 6,
+    "subjectId": "science",
+    "question": "Which gas is most abundant in the Earth's atmosphere?",
+    "options": ["Oxygen", "Carbon Dioxide", "Hydrogen", "Nitrogen"],
+    "answer": "Nitrogen"
+  },
+  {
+    "id": 7,
+    "subjectId": "science",
+    "question": "What is the chemical symbol for Gold?",
+    "options": ["Gd", "Ag", "Au", "Pb"],
+    "answer": "Au"
+  },
+  {
+    "id": 8,
+    "subjectId": "science",
+    "question": "What is the speed of light in a vacuum roughly?",
+    "options": ["150,000 km/s", "300,000 km/s", "450,000 km/s", "1,000,000 km/s"],
+    "answer": "300,000 km/s"
+  },
+  {
+    "id": 9,
+    "subjectId": "science",
+    "question": "Which planet is known as the Red Planet?",
+    "options": ["Venus", "Mars", "Jupiter", "Saturn"],
+    "answer": "Mars"
+  },
+  {
+    "id": 10,
+    "subjectId": "science",
+    "question": "What is the powerhouse of the cell?",
+    "options": ["Nucleus", "Ribosome", "Mitochondria", "Golgi Apparatus"],
+    "answer": "Mitochondria"
+  },
+  {
+    "id": 11,
+    "subjectId": "history",
+    "question": "Who was the first President of the United States?",
+    "options": ["Thomas Jefferson", "John Adams", "Benjamin Franklin", "George Washington"],
+    "answer": "George Washington"
+  },
+  {
+    "id": 12,
+    "subjectId": "history",
+    "question": "In which year did World War II end?",
+    "options": ["1918", "1939", "1945", "1953"],
+    "answer": "1945"
+  },
+  {
+    "id": 13,
+    "subjectId": "history",
+    "question": "Which ancient civilization built the pyramids of Giza?",
+    "options": ["Romans", "Greeks", "Egyptians", "Mesopotamians"],
+    "answer": "Egyptians"
+  },
+  {
+    "id": 14,
+    "subjectId": "history",
+    "question": "Who was the legendary queen of ancient Egypt famous for her alliances with Julius Caesar?",
+    "options": ["Nefertiti", "Cleopatra", "Hatshepsut", "Arsinoe IV"],
+    "answer": "Cleopatra"
+  },
+  {
+    "id": 15,
+    "subjectId": "history",
+    "question": "What historic document was signed in 1215 to limit the power of the British monarchy?",
+    "options": ["The Magna Carta", "Declaration of Independence", "The Bill of Rights", "Treaty of Versailles"],
+    "answer": "The Magna Carta"
+  }
+]

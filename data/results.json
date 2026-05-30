@@ -1,0 +1,191 @@
+[
+  {
+    "id": "res-101",
+    "studentName": "Sophia Miller",
+    "subjectId": "maths",
+    "subjectName": "Mathematics",
+    "totalQuestions": 5,
+    "attemptedQuestions": 5,
+    "correctAnswers": 4,
+    "wrongAnswers": 1,
+    "skippedQuestions": 0,
+    "finalScore": 3.75,
+    "percentage": 80.0,
+    "passFailStatus": "Pass",
+    "testDate": "2026-05-28T14:30:00.000Z",
+    "negativeMarking": true,
+    "answersReview": [
+      {
+        "questionId": 1,
+        "questionText": "What is the value of Pi (π) rounded to two decimal places?",
+        "options": ["3.12", "3.14", "3.16", "3.18"],
+        "correctAnswer": "3.14",
+        "selectedAnswer": "3.14",
+        "isCorrect": true,
+        "timeTaken": 11
+      },
+      {
+        "questionId": 2,
+        "questionText": "What is the square root of 144?",
+        "options": ["10", "11", "12", "14"],
+        "correctAnswer": "12",
+        "selectedAnswer": "12",
+        "isCorrect": true,
+        "timeTaken": 5
+      },
+      {
+        "questionId": 3,
+        "questionText": "If 3x + 5 = 20, what is the value of x?",
+        "options": ["3", "4", "5", "6"],
+        "correctAnswer": "5",
+        "selectedAnswer": "5",
+        "isCorrect": true,
+        "timeTaken": 8
+      },
+      {
+        "questionId": 4,
+        "questionText": "What is the sum of angles in a triangle?",
+        "options": ["90°", "180°", "270°", "360°"],
+        "correctAnswer": "180°",
+        "selectedAnswer": "180°",
+        "isCorrect": true,
+        "timeTaken": 4
+      },
+      {
+        "questionId": 5,
+        "questionText": "Which of the following is a prime number?",
+        "options": ["9", "15", "21", "23"],
+        "correctAnswer": "23",
+        "selectedAnswer": "9",
+        "isCorrect": false,
+        "timeTaken": 12
+      }
+    ]
+  },
+  {
+    "id": "res-102",
+    "studentName": "Alex Rivera",
+    "subjectId": "science",
+    "subjectName": "Science",
+    "totalQuestions": 5,
+    "attemptedQuestions": 4,
+    "correctAnswers": 3,
+    "wrongAnswers": 1,
+    "skippedQuestions": 1,
+    "finalScore": 3.0,
+    "percentage": 60.0,
+    "passFailStatus": "Pass",
+    "testDate": "2026-05-29T10:15:00.000Z",
+    "negativeMarking": false,
+    "answersReview": [
+      {
+        "questionId": 6,
+        "questionText": "Which gas is most abundant in the Earth's atmosphere?",
+        "options": ["Oxygen", "Carbon Dioxide", "Hydrogen", "Nitrogen"],
+        "correctAnswer": "Nitrogen",
+        "selectedAnswer": "Nitrogen",
+        "isCorrect": true,
+        "timeTaken": 9
+      },
+      {
+        "questionId": 7,
+        "questionText": "What is the chemical symbol for Gold?",
+        "options": ["Gd", "Ag", "Au", "Pb"],
+        "correctAnswer": "Au",
+        "selectedAnswer": "Au",
+        "isCorrect": true,
+        "timeTaken": 3
+      },
+      {
+        "questionId": 8,
+        "questionText": "What is the speed of light in a vacuum roughly?",
+        "options": ["150,000 km/s", "300,000 km/s", "450,000 km/s", "1,000,000 km/s"],
+        "correctAnswer": "300,000 km/s",
+        "selectedAnswer": "150,000 km/s",
+        "isCorrect": false,
+        "timeTaken": 14
+      },
+      {
+        "questionId": 9,
+        "questionText": "Which planet is known as the Red Planet?",
+        "options": ["Venus", "Mars", "Jupiter", "Saturn"],
+        "correctAnswer": "Mars",
+        "selectedAnswer": null,
+        "isCorrect": false,
+        "timeTaken": 0
+      },
+      {
+        "questionId": 10,
+        "questionText": "What is the powerhouse of the cell?",
+        "options": ["Nucleus", "Ribosome", "Mitochondria", "Golgi Apparatus"],
+        "correctAnswer": "Mitochondria",
+        "selectedAnswer": "Mitochondria",
+        "isCorrect": true,
+        "timeTaken": 6
+      }
+    ]
+  },
+  {
+    "id": "res-103",
+    "studentName": "Emma Watson",
+    "subjectId": "history",
+    "subjectName": "History",
+    "totalQuestions": 5,
+    "attemptedQuestions": 5,
+    "correctAnswers": 5,
+    "wrongAnswers": 0,
+    "skippedQuestions": 0,
+    "finalScore": 5.0,
+    "percentage": 100.0,
+    "passFailStatus": "Pass",
+    "testDate": "2026-05-30T01:00:00.000Z",
+    "negativeMarking": false,
+    "answersReview": [
+      {
+        "questionId": 11,
+        "questionText": "Who was the first President of the United States?",
+        "options": ["Thomas Jefferson", "John Adams", "Benjamin Franklin", "George Washington"],
+        "correctAnswer": "George Washington",
+        "selectedAnswer": "George Washington",
+        "isCorrect": true,
+        "timeTaken": 5
+      },
+      {
+        "questionId": 12,
+        "questionText": "In which year did World War II end?",
+        "options": ["1918", "1939", "1945", "1953"],
+        "correctAnswer": "1945",
+        "selectedAnswer": "1945",
+        "isCorrect": true,
+        "timeTaken": 7
+      },
+      {
+        "questionId": 13,
+        "questionText": "Which ancient civilization built the pyramids of Giza?",
+        "options": ["Romans", "Greeks", "Egyptians", "Mesopotamians"],
+        "correctAnswer": "Egyptians",
+        "selectedAnswer": "Egyptians",
+        "isCorrect": true,
+        "timeTaken": 4
+      },
+      {
+        "questionId": 14,
+        "questionText": "Who was the legendary queen of ancient Egypt famous for her alliances with Julius Caesar?",
+        "options": ["Nefertiti", "Cleopatra", "Hatshepsut", "Arsinoe IV"],
+        "correctAnswer": "Cleopatra",
+        "selectedAnswer": "Cleopatra",
+        "isCorrect": true,
+        "timeTaken": 6
+      },
+      {
+        "questionId": 15,
+        "questionText": "What historic document was signed in 1215 to limit the power of the British monarchy?",
+        "options": ["The Magna Carta", "Declaration of Independence", "The Bill of Rights", "Treaty of Versailles"],
+        "correctAnswer": "The Magna Carta",
+        "selectedAnswer": "The Magna Carta",
+        "isCorrect": true,
+        "timeTaken": 11
+      }
+    ]
+  }
+]
