@@ -589,7 +589,7 @@ app.get("/api/dashboard-stats", (req: Request, res: Response) => {
 app.post("/api/admin/verify", (req: Request, res: Response) => {
   const { pin } = req.body;
   // Strip quotes and trim whitespaces that can occur from literal configuration parsers
-  const rawPin = process.env.ADMIN_SECRET_PIN || "1172";
+  const rawPin = process.env.ADMIN_SECRET_PIN || 1172;
   const secureAdminPin = rawPin.replace(/^["']|["']$/g, "").trim();
   const incomingPin = (pin || "").toString().trim();
   
